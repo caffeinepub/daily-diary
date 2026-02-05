@@ -1,0 +1,55 @@
+{
+  "kind": "build_request",
+  "title": "Fix Calendar page: move calendar to top and show Today date label above it",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Ensure the calendar UI section is positioned at the top of the Calendar page content (above the entries list) on all breakpoints, so users do not have to scroll to reach the calendar.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "カレンダー上に持ってきてないよね？"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On /calendar, the calendar component is rendered above the entries list on mobile and desktop layouts.",
+        "When the Calendar page loads at typical viewport sizes, the calendar section is immediately visible without scrolling (i.e., it appears in the initial viewport area, not pushed below other content due to spacing/padding)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Display a clear, localized 'Today: <date>' label above the calendar (near the top of the calendar section) so the current date is always visible to the user.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "あと、今日の日付をカレンダーの上に書くって言ってたのに、ないよ？"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On /calendar, a visible label reading the localized equivalent of 'Today: <formatted date>' is rendered above (or in the top header area of) the calendar section.",
+        "The date in the 'Today' label is formatted using the active app language/locale (e.g., via Intl.DateTimeFormat) and updates when the user changes language.",
+        "The 'Today' label remains visible regardless of whether a date is selected in the calendar."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (shadcn UI components are read-only).",
+    "Do not edit files listed as immutable paths in SYSTEM_CONTEXT.frontend.immutablePaths."
+  ],
+  "nonGoals": [
+    "No backend/canister changes.",
+    "No changes to journal entry storage, tags, or profile behavior.",
+    "No new navigation items or routes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [
+    "Calendar is not positioned at the top as expected.",
+    "Today's date is not displayed above the calendar (missing header/date label)."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-ensure-the-calendar-ui-section-is-positioned-at-the-top-of-the-calendar-page-content-above-the-entries-list-on-all-breakpoints-so-users-do-not-have-to-scroll-to-reach-the-calendar",
+      "title": "Ensure the calendar UI section is positioned at the top of the Calendar page content (above the entries list) on all breakpoints, so users do not have to scroll to reach the calendar.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-clear-localized-today-date-label-above-the-calendar-near-the-top-of-the-calendar-section-so-the-current-date-is-always-visible-to-the-user",
+      "title": "Display a clear, localized 'Today: <date>' label above the calendar (near the top of the calendar section) so the current date is always visible to the user.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [],
+  "projectName": "Fix Calendar page: move calendar to top and show Today date label above it",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

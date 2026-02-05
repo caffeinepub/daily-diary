@@ -1,2 +1,3 @@
-# daily-diary
-Exported from Caffeine project: Fix Calendar page: move calendar to top and show Today date label above it
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

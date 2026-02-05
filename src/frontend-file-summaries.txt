@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Main application component with ThemeProvider, LanguageProvider, TanStack Router setup for all 10 pages, authentication guard, and profile setup dialog.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations with multi-language toast notifications and proper error handling.",
+  "frontend/src/components/Layout.tsx": "Main layout component with responsive sidebar navigation, header with language selector visible on all screen sizes next to theme toggle and user info, mobile menu sheet with language selector, multi-language support, and gradient-enhanced modern UI design.",
+  "frontend/src/components/ProfileSetupDialog.tsx": "Modal dialog for first-time user profile setup with multi-language support, gradient-styled UI, and conversion function to map frontend Language type to backend LanguagePreference enum.",
+  "frontend/src/pages/LoginPage.tsx": "Landing page with Internet Identity login, app branding, feature highlights, multi-language support with visible language selector at the top, and premium gradient design.",
+  "frontend/src/pages/HomePage.tsx": "Main dashboard displaying statistics cards, recent entries, and quick action links with striking visual design and animations, with fixed duration conflicts.",
+  "frontend/src/pages/WritePage.tsx": "Entry creation page with title, content, and tag inputs featuring glassmorphism styling and smooth transitions, with fixed duration conflicts.",
+  "frontend/src/pages/CalendarPage.tsx": "Calendar view page with calendar section positioned at the top with reduced spacing for better initial viewport visibility, localized \"Today\" date label prominently displayed in the calendar card header (independent of date selection), responsive calendar scaling (scale-110 on md+ instead of scale-125), and entries display section below with glassmorphism effects and smooth animations.",
+  "frontend/src/pages/PastPage.tsx": "Historical entries list page with delete functionality and animated card layouts featuring glassmorphism effects, with fixed duration conflicts.",
+  "frontend/src/pages/SearchPage.tsx": "Search interface for filtering journal entries by keywords with real-time results and animated cards, with fixed duration conflicts.",
+  "frontend/src/pages/TagsPage.tsx": "Tag management interface with creation, deletion, and entry filtering by tags featuring glassmorphism and animations, with fixed duration conflicts.",
+  "frontend/src/pages/StatsPage.tsx": "Statistics dashboard showing writing metrics, top tags with progress bars, and habit tracking with animated visual elements, with fixed duration conflicts.",
+  "frontend/src/pages/ExportPage.tsx": "Data export page allowing users to download journal entries in JSON or text format with animated cards and visual effects, with fixed duration conflicts.",
+  "frontend/src/pages/SettingsPage.tsx": "Settings page with profile management, language selector (all six languages: Japanese, English, Spanish, French, Chinese, Korean), theme toggle (light/dark/system), notifications switch, and modern card-based design with gradients, including conversion functions between frontend and backend language types.",
+  "frontend/src/pages/RandomPage.tsx": "Random entry display page with shuffle functionality and animated visual effects, with fixed duration conflicts.",
+  "frontend/src/index.css": "Global styles with enhanced purple-themed OKLCH color system for light and dark modes, custom animations for fade-in and slide-in effects, and improved design tokens.",
+  "frontend/src/lib/i18n.ts": "Translation system with six language support (Japanese, English, Spanish, French, Chinese, Korean), including all UI text translations with new \"today\" label for calendar page and browser language detection utility for all supported languages.",
+  "frontend/src/hooks/useLanguage.tsx": "Language context provider and hook for managing app language state with localStorage persistence, user profile synchronization, and conversion between frontend Language type and backend LanguagePreference enum for all six supported languages.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color system, custom shadows for glow effects, and animation utilities for modern UI.",
+  "frontend/src/components/LanguageSelect.tsx": "Reusable language selector component that integrates with useLanguage hook and displays all six supported languages (ja/en/es/fr/zh/ko) with a Languages icon."
+}

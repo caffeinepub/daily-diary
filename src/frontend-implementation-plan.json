@@ -1,0 +1,38 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Calendar page layout fix: calendar at top + localized Today date label",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Reposition the calendar section to the top of the Calendar page content and ensure it is immediately visible (no initial scroll) across breakpoints.",
+      "acceptanceCriteria": [
+        "On /calendar, the calendar component is rendered above the entries list on mobile and desktop layouts.",
+        "When the Calendar page loads at typical viewport sizes, the calendar section is immediately visible without scrolling (i.e., it appears in the initial viewport area, not pushed below other content due to spacing/padding)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CalendarPage.tsx",
+          "operation": "modify",
+          "description": "Adjust Calendar page layout and responsive spacing so the calendar card reliably appears before the entries list at all breakpoints, and reduce/normalize top padding, heading sizing, and calendar scaling/padding (e.g., avoid overly large scale and large paddings on small screens) so the calendar remains visible within the initial viewport on typical mobile/desktop sizes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Show a clear, localized 'Today: <date>' label above the calendar that stays visible independent of date selection and reacts to language changes.",
+      "acceptanceCriteria": [
+        "On /calendar, a visible label reading the localized equivalent of 'Today: <formatted date>' is rendered above (or in the top header area of) the calendar section.",
+        "The date in the 'Today' label is formatted using the active app language/locale (e.g., via Intl.DateTimeFormat) and updates when the user changes language.",
+        "The 'Today' label remains visible regardless of whether a date is selected in the calendar."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CalendarPage.tsx",
+          "operation": "modify",
+          "description": "Add a dedicated 'Today: <formatted date>' label above the calendar (not dependent on selectedDate), using existing language state (useLanguage) and localized formatting via Intl.DateTimeFormat; ensure it remains visible in the calendar section header/top area for all breakpoints."
+        }
+      ]
+    }
+  ]
+}
